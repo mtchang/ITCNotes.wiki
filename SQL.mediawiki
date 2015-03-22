@@ -1,0 +1,47 @@
+= 前言 =
+* SQL 資料庫語言是關聯式資料庫系統中常見的存取資料庫的一種語言，熟悉資料庫的使用可以讓使用者在開發程式時更無所不利。
+* (W|L|M)AMP 指的是 Windows or Linux or MacOS + Apache + MySQL + PHP 3種軟體加上一個OS組合而成的開發模式，且因為是遵循開放原始碼的開發模式在軟體取得的成本上非常的低廉。
+* 資料庫在一般開放上常用的有 MS-SQL , PL/SQL(Oracle) , MySQL , PostgreSQL等常用的開放原始碼軟體，此課程以標準的 ANSI SQL 作說明，必要時加入個語言適當地補充語法的不同。
+
+= 上課前的準備 =
+* [[sql_agent|課程大綱及資料下載]] - 課綱
+
+= SQL課程內容 =
+:# [[sql-1|資料庫介紹及環境熟悉]]
+:# [[sql-2|SQL的基礎與基本操作]]
+:# [[sql-3|複雜的資料操作]]
+:# [[sql-4|SQL與程式的連結]] 
+:# [[sql-5|結合視景與交易]]
+:# [[sql-6|預存程序及SQL安全]]
+
+= 延伸閱讀 =
+== 資料庫安裝 ==
+* MySQL
+:* [[WAMP_install]] - windows 版本的 Apache + MySQL + PHP 安裝套件及資料庫簡易設定
+:* [[LAMP_install]] - Linux 上安裝 LAMP ，使用 Debian Linux
+:* [[sql_mysql_useradd|MySQL建立單一使用者的環境指令]]
+:* [[sql_mysql_linuxcmd|MySQL在Lnux下的命令列操作]]
+
+* PostgreSQL
+:* [[PostgreSQL_install|PostgreSQL在Linux上的安裝]]
+
+* MSSQL
+:* [[sql_install_mssql_express|MS-SQL express版本安裝]]
+:* [[sql_mssql_useradd|MS-SQL建立多使用者及多DB的環境指令]]-管理者可以透過這裡提供的sql script預先建立多使用者環境。
+
+== 範例資料庫 == 
+* 範例資料庫 - 資料來源國家乙級軟體應用技術士範本資料庫
+:* [[sql-sampledb|sampledb資料庫範本檔案]]-此講義所使用的資料庫範本內容，請匯入你的資料庫系統後以利後續操作。
+
+== Oracle ==
+* [[Oracle-1|Oracle安裝與使用]]-第一次安裝及使用的方式筆記
+
+= 參考 =
+* http://www.mis.nsysu.edu.tw/db-book/home.htm 黃三益教授的講義
+* http://yes.nctu.edu.tw/SQL/
+* http://www.pgsql.com/
+* http://www.mysql.com/
+* http://www.1keydata.com/tw/sql/sql.html
+
+
+
