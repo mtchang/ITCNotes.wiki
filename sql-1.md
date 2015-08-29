@@ -1,0 +1,1 @@
+![SQL 是資料庫的查詢語言](http://jangmt.com/wiki/images/b/b2/Sql_inter.jpg)
